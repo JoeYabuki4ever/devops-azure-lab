@@ -1,0 +1,9 @@
+# Azure DevOps Lab
+
+Name: Taharim Haque
+Student ID: 101418321
+
+This lab uses two separate Azure Ubuntu virtual machines.
+
+- VM 1: Java, Jenkins, Docker, and Git
+- VM 2: Java, PostgreSQL, and SonarQube
